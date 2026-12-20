@@ -1326,7 +1326,7 @@
       ],
       "front": {
         "destiny": "3",
-        "gametext": "Deploy on table. If no senator here, you may place a senator here from hand to subtract 3 from any battle destiny just drawn. If a taxation agenda here, your draw phase, you may activate 1 Force; opponent must use 1 Force (if possible).",
+        "gametext": "Deploy on table. If no senator here, you may place a senator here from hand to subtract 3 from any battle destiny just drawn. If a taxation agenda here, during your draw phase, you may activate 1 Force; opponent must use 1 Force (if possible).",
         "icons": [
           "Episode I",
           "Coruscant"
@@ -1360,7 +1360,7 @@
       ],
       "front": {
         "destiny": "4",
-        "gametext": "Unless your starship site or Death Star on table, deploy Emperor to your site (even if converted) and up to three Effects that deploy for free, are [Immune to Alter], and have 'deploy on table' (or 'deploy on your side of table') in game text. Light Side goes first. Place Interrupt in Lost Pile.",
+        "gametext": "Unless your starship site or Death Star on table, deploy Emperor to your site (even if converted) and up to three Effects that deploy for free, are [Immune to Alter], and have 'deploy on table' (or 'deploy on your side of table') in game text. Light Side goes first. Place this Interrupt in Lost Pile.",
         "icons": [
           "Death Star II",
           "Set 1"
@@ -2603,7 +2603,7 @@
           "Set 0"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/Virtual0-Dark/large/altercoruscant.gif",
-        "lore": "A user of the Force can subjugate the will of others or alter the environment at a distance, as when Vader 'disciplines' those whose lack of faith disturbs him.",
+        "lore": "Those who can use the Force are able to manipulate the objects around them to their advantage.",
         "subType": "Used Or Lost",
         "title": "Alter (Coruscant) (V)",
         "type": "Interrupt",
@@ -4955,7 +4955,7 @@
           "Jabba's Palace"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/JabbasPalace-Dark/large/beedo.gif",
-        "lore": "Rodian bounty hunter. Relative of Greedo. Taking Greedo's place in Jabba's court. Fearful of Jabba's wraith. Notorious sycophant.",
+        "lore": "Rodian bounty hunter. Relative of Greedo. Taking Greedo's place in Jabba's court. Fearful of Jabba's wrath. Notorious sycophant.",
         "power": "2",
         "subType": "Alien",
         "title": "•Beedo",
@@ -7984,7 +7984,7 @@
           "Special Edition"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/SpecialEdition-Dark/large/bosskinhoundstooth.gif",
-        "lore": "Bossk once said of his ship, 'Greeezeg out nikek!'",
+        "lore": "Bossk once said of his ship, 'Greeezeg uut nikek!'",
         "power": "5",
         "subType": "Capital: Modified Corellian Freighter",
         "title": "•Bossk In Hound's Tooth",
@@ -8038,7 +8038,7 @@
           "Set 0"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/Virtual0-Dark/large/bosskinhoundstooth.gif",
-        "lore": "Bossk once said of his ship, 'Greeezeg out nikek!'",
+        "lore": "Bossk once said of his ship, 'Greeezeg uut nikek!'",
         "power": "6",
         "subType": "Capital: Modified Corellian Freighter",
         "title": "•Bossk In Hound's Tooth (V)",
@@ -9564,7 +9564,7 @@
           "Theed Palace"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/TheedPalace-Dark/large/ceasefire.gif",
-        "lore": "The amount of time it takes for a subcommand to transfer to an officer battle droid, and then to the rest of his regiment, is .396 of a second.",
+        "lore": "The amount of time it takes for a sub-command to transfer to an officer battle droid, and then to the rest of his regiment, is .396 of a second.",
         "subType": "Used",
         "title": "•Cease Fire!",
         "type": "Interrupt",
@@ -9937,7 +9937,7 @@
         "deploy": "2",
         "destiny": "2",
         "forfeit": "3",
-        "gametext": "While on Cloud City, adds 4 to destiny of each of your miners drawn for battle destiny and adds 1 to your Force drains at related cloud sectors where you have a minor or refinery (adds 2 if both).",
+        "gametext": "While on Cloud City, adds 4 to destiny of each of your miners drawn for battle destiny and adds 1 to your Force drains at related cloud sectors where you have a miner or refinery (adds 2 if both).",
         "icons": [
           "Warrior",
           "Special Edition"
@@ -11161,7 +11161,7 @@
           "Force-Attuned"
         ],
         "forfeit": "4",
-        "gametext": "While at Bunker of an Endor battleground site, prevents Ominous Rumors from being canceled. Your [Endor] troopers may move as a 'react' to same site.",
+        "gametext": "While at Bunker or an Endor battleground site, prevents Ominous Rumors from being canceled. Your [Endor] troopers may move as a 'react' to same site.",
         "icons": [
           "Warrior",
           "Endor"
@@ -11492,12 +11492,12 @@
       "counterpart": "Squadron Assignments",
       "front": {
         "destiny": "5",
-        "gametext": "Deploy on table. During your deploy phase, you may reveal one unpiloted starfighter from hand to takes its matching pilot character from Reserve Deck (or vice versa) and deploy both simultaneously; reshuffle. (Immune to Alter.)",
+        "gametext": "Deploy on table. During your deploy phase, you may reveal one unpiloted starfighter from hand to take its matching pilot character from Reserve Deck (or vice versa) and deploy both simultaneously; reshuffle. (Immune to Alter.)",
         "icons": [
           "Death Star II"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/DeathStarII-Dark/large/combatresponse.gif",
-        "lore": "Being stationed at Endor during the construction of the second Dearth Star allows Imperial pilots time to train in the latest starfighter combat techniques.",
+        "lore": "Being stationed at Endor during the construction of the second Death Star allows Imperial pilots time to train in the latest starfighter combat techniques.",
         "title": "•Combat Response",
         "type": "Effect",
         "uniqueness": "*"
@@ -16104,7 +16104,7 @@
       "front": {
         "destiny": "3",
         "errataSymbol": "E1",
-        "gametext": "Deploy on any system. Adds X to your total at that system, where X = number of your starships present. Your troopers and combat vehicles may shuttle to related sites for free.",
+        "gametext": "Deploy on any system. Adds X to your total power at that system, where X = number of your starships present. Your troopers and combat vehicles may shuttle to related sites for free.",
         "icons": [
           "Hoth"
         ],
@@ -19366,7 +19366,7 @@
       "counterpart": "Rebel Fleet",
       "front": {
         "destiny": "3",
-        "gametext": "Deploy on your side of table. Once per turn, you may cancel a Force drain by placing her from hand any non-unique starfighter. Starfighters may deploy from here as if from hand (if Effect canceled by opponent, any starfighters here may immediately deploy for free).",
+        "gametext": "Deploy on your side of table. Once per turn, you may cancel a Force drain by placing here from hand any non-unique starfighter. Starfighters may deploy from here as if from hand (if Effect canceled by opponent, any starfighters here may immediately deploy for free).",
         "icons": [
           "Special Edition"
         ],
@@ -20965,7 +20965,7 @@
       "front": {
         "darkSideIcons": 2,
         "destiny": "0",
-        "gametext": "Dark: If you control, for each of your starships here, your total power is +1 in battles at Endor site. Light: If you have no Ewoks on Endor, Force drain -1 here. To move or deploy your starship to here requires +1 Force.",
+        "gametext": "Dark: If you control, for each of your starships here, your total power is +1 in battles at Endor sites. Light: If you have no Ewoks on Endor, Force drain -1 here. To move or deploy your starship to here requires +1 Force.",
         "icons": [
           "Planet",
           "Endor"
@@ -21506,7 +21506,7 @@
           "Reflections 3"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/ReflectionsIII-Dark/large/energywalls.gif",
-        "lore": "Theed security protocol proved to be a deciding variable in the duel of the fates.",
+        "lore": "Divide and conquer can be a powerful warfare tactic.",
         "subType": "Immediate",
         "title": "•Energy Walls",
         "type": "Effect",
@@ -22466,7 +22466,7 @@
           "Hoth"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/Hoth-Dark/large/exposure.gif",
-        "lore": "'Artoo says the chances of survival are 125 to 1.'",
+        "lore": "'Artoo says the chances of survival are 725 to 1.'",
         "subType": "Lost",
         "title": "Exposure",
         "type": "Interrupt",
@@ -24673,7 +24673,7 @@
           "Coruscant"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/Coruscant-Dark/large/gardullathehutt.gif",
-        "lore": "Well-known as a gambler and a gangster. Gardulla was a former owner of Shmi and Anakin Skywalker, before losing them in a bet to the Toydarian junk dealer, Watto.",
+        "lore": "Well-known as a gambler and a gangster. Gardulla was the former owner of Shmi and Anakin Skywalker before she lost them in a bet to the Toydarian junk dealer, Watto.",
         "power": "3",
         "subType": "Alien",
         "title": "•Gardulla The Hutt",
@@ -27385,7 +27385,7 @@
       "front": {
         "destiny": "5",
         "errataSymbol": "E1",
-        "gametext": "Deploy on an opponent's smuggler, gambler, or thief. If subsequently captured, seized by a bounty hunter and then transfered to Jabba's Palace Dungeon, retrieve Force equal to character's forfeit (+6 if Han) and lose effect. (Immune to Alter.)",
+        "gametext": "Deploy on an opponent's smuggler, gambler, or thief. If subsequently captured, seized by a bounty hunter and then transferred to Jabba's Palace: Dungeon, retrieve Force equal to character's forfeit (+6 if Han) and lose effect. (Immune to Alter.)",
         "icons": [
           "Jabba's Palace"
         ],
@@ -27480,7 +27480,7 @@
     {
       "front": {
         "destiny": "0",
-        "gametext": "[0] Corscant [1] Carida, Corellia, Eriadu, Kirdo III, Kuat [2] Alderaan, Bothuwui, Kiffex, Rendili, Tibrin, Wakeelmui [3] Malastare, Nal Hutta, Raithal, Ralltiir [4] Aquaris, Chandrila, Corulag, Yavin 4* [5] Anoat, Dantooine, Hoth*, Naboo [6] Bespin, Fondor, Kashyyyk, Mon Calamari [7] Clak'dor VII, Ord Mantell, Roche, Sullust, Tatooine [8] Endor, Kessel [9] Dagobah, Gall * Known Rebel Base",
+        "gametext": "[0] Coruscant [1] Carida, Corellia, Eriadu, Kirdo III, Kuat [2] Alderaan, Bothuwui, Kiffex, Rendili, Tibrin, Wakeelmui [3] Malastare, Nal Hutta, Raithal, Ralltiir [4] Aquaris, Chandrila, Corulag, Yavin 4* [5] Anoat, Dantooine, Hoth*, Naboo [6] Bespin, Fondor, Kashyyyk, Mon Calamari [7] Clak'dor VII, Ord Mantell, Roche, Sullust, Tatooine [8] Endor, Kessel [9] Dagobah, Gall * Known Rebel Base",
         "icons": [
           "Premium"
         ],
@@ -30096,7 +30096,7 @@
           "Scomp Link"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/Premiere-Dark/large/imperialclassstardestroyer.gif",
-        "lore": "Mainstay of Imperial Navy. 1.6 kilometers long. Has hangars and facilities for TIE fighter squadrons, shuttles, drop-ships and combat vehicles such as AT-ATs and AT-ATs.",
+        "lore": "Mainstay of Imperial Navy. 1.6 kilometers long. Has hangars and facilities for TIE fighter squadrons, shuttles, drop-ships and combat vehicles such as AT-ATs and AT-STs.",
         "power": "8",
         "subType": "Capital: Imperial-Class Star Destroyer",
         "title": "Imperial-Class Star Destroyer",
@@ -31138,7 +31138,7 @@
           "Force-Sensitive"
         ],
         "forfeit": "7",
-        "gametext": "Deploy -2 at Tatooine or Nal Hutta. To use his landspeed requires +2 Force. May escort a captive. While at Audience Chamber, adds 1 to forfeit of all your other aliens and allows you to activate 1 Force for whenever you Force drain with an alien. Immune to attrition < 4.",
+        "gametext": "Deploy -2 at Tatooine or Nal Hutta. To use his landspeed requires +2 Force. May escort a captive. While at Audience Chamber, adds 1 to forfeit of all your other aliens and allows you to activate 1 Force whenever you Force drain with an alien. Immune to attrition < 4.",
         "icons": [
           "Jabba's Palace"
         ],
@@ -31366,7 +31366,7 @@
       "front": {
         "darkSideIcons": 2,
         "destiny": "0",
-        "gametext": "Dark: One per game you may deploy one alien here from Reserve Deck; reshuffle. Light: If you control, may use 4 Force to cancel Scum and Villainy. Immune to Revolution.",
+        "gametext": "Dark: Once per game you may deploy one alien here from Reserve Deck; reshuffle. Light: If you control, may use 4 Force to cancel Scum and Villainy. Immune to Revolution.",
         "icons": [
           "Interior",
           "Planet",
@@ -33529,7 +33529,7 @@
       "front": {
         "destiny": "4",
         "errataSymbol": "E1",
-        "gametext": "Deploy on table with up to any number of Defensive Shields from outside your deck face-down under here. Four times per game, may play a Defensive Shield from here (as if from hand). Unless canceling your Interrupt, opponent may not play Recoil In Fear until the end of your first turn.",
+        "gametext": "Deploy on table with any number of Defensive Shields from outside your deck face-down under here. Four times per game, may play a Defensive Shield from here (as if from hand). Unless canceling your Interrupt, opponent may not play Recoil In Fear until the end of your first turn.",
         "icons": [
           "Dagobah",
           "Set 0"
@@ -35098,7 +35098,7 @@
         "deploy": "2",
         "destiny": "2",
         "forfeit": "4",
-        "gametext": "Power +2 while present with a stormtrooper. You Rebel Scum target a Rebel at same site is a Used Interrupt and is immune to Sense. Immune to attrition < number of stormtroopers present.",
+        "gametext": "Power +2 while present with a stormtrooper. You Rebel Scum targeting a Rebel at same site is a Used Interrupt and is immune to Sense. Immune to attrition < number of stormtroopers present.",
         "icons": [
           "Warrior",
           "Endor"
@@ -36875,7 +36875,7 @@
           "Death Star II"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/DeathStarII-Dark/large/majorturrphennir.gif",
-        "lore": "Executive officer of the 181st Imperial Fighter Wing. Older brother killed by Wedge Antillies at the Battle of Yavin.",
+        "lore": "Executive officer of the 181st Imperial Fighter Wing. Older brother killed by Wedge Antilles at the Battle of Yavin.",
         "power": "2",
         "subType": "Imperial",
         "title": "•Major Turr Phennir",
@@ -37037,7 +37037,7 @@
           "Cloud City"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/CloudCity-Dark/large/mandalorianarmor.gif",
-        "lore": "Contains wrist lasers, rocket dart launchers, a flame projector, a projectable grappling hook, a concussion grenade launcher, four kinds of sensors and a broad band antenna.",
+        "lore": "Contains wrist lasers, rocket dart launchers, a flame projector, a projected grappling hook, a concussion grenade launcher, four kinds of sensors and a broad band antenna.",
         "title": "•Mandalorian Armor",
         "type": "Device",
         "uniqueness": "*"
@@ -38695,7 +38695,7 @@
     {
       "front": {
         "destiny": "3",
-        "gametext": "Deploy on a Rebel. At the end of each opponent's battle phases, if you have presence at the location where that Rebel has presences and a battle did not take place there, opponent loses 4 Force.",
+        "gametext": "Deploy on a Rebel. At the end of each opponent's battle phases, if you have presence at the location where that Rebel has presence and a battle did not take place there, opponent loses 4 Force.",
         "icons": [
           "Dagobah"
         ],
@@ -44170,7 +44170,7 @@
     {
       "front": {
         "destiny": "3",
-        "gametext": "Deploy on your side of table. During your draw phase, you make use 2 Force to search through your Lost Pile. Take one Hidden Weapons into hand or take any one blaster and immediately deploy it (for free).",
+        "gametext": "Deploy on your side of table. During your draw phase, you may use 2 Force to search your Lost Pile. Take one Hidden Weapons into hand or take any one blaster and immediately deploy it (for free).",
         "icons": [
           "Jabba's Palace"
         ],
@@ -44945,7 +44945,7 @@
       ],
       "front": {
         "destiny": "4",
-        "gametext": "Deploy on a Rebel Base system if you occupy at least two related battleground sites. During each of your control phases, opponent loses 1 Force for each related battleground sit you occupy. Canceled if opponent controls this system. (Immune to Alter.)",
+        "gametext": "Deploy on a Rebel Base system if you occupy at least two related battleground sites. During each of your control phases, opponent loses 1 Force for each related battleground site you occupy. Canceled if opponent controls this system. (Immune to Alter.)",
         "icons": [
           "Special Edition"
         ],
@@ -45341,7 +45341,7 @@
       "counterpart": "Ultimatum",
       "front": {
         "destiny": "4",
-        "gametext": "Deploy on your side of table. While you occupy at least 3 battlegrounds or opponent occupies no battle grounds, you lose no more than 2 Force from each Force drain or insert card. (Immune to Alter.)",
+        "gametext": "Deploy on your side of table. While you occupy at least 3 battlegrounds or opponent occupies no battlegrounds, you lose no more than 2 Force from each Force drain or insert card. (Immune to Alter.)",
         "icons": [
           "Jabba's Palace"
         ],
@@ -46057,7 +46057,7 @@
           "Force-Attuned"
         ],
         "forfeit": "4",
-        "gametext": "While at Theed Palce Throne Room, your attrition against opponent in battles at same and related Naboo sites is +X, where X = number of battle droids present at that site. While with a battle droid, Haako is power and defense value +2.",
+        "gametext": "While at Theed Palace Throne Room, your attrition against opponent in battles at same and related Naboo sites is +X, where X = number of battle droids present at that site. While with a battle droid, Haako is power and defense value +2.",
         "icons": [
           "Episode I",
           "Theed Palace"
@@ -46098,7 +46098,7 @@
           "Force-Attuned"
         ],
         "forfeit": "4",
-        "gametext": "While at Theed Palce Throne Room, your attrition against opponent in battles at same and related Naboo sites is +X, where X = number of battle droids present at that site. While with a battle droid, Haako is power and defense value +2.",
+        "gametext": "While at Theed Palace Throne Room, your attrition against opponent in battles at same and related Naboo sites is +X, where X = number of battle droids present at that site. While with a battle droid, Haako is power and defense value +2.",
         "icons": [
           "Episode I",
           "Theed Palace"
@@ -46137,7 +46137,7 @@
         "deploy": "2",
         "destiny": "3",
         "forfeit": "3",
-        "gametext": "Power and forfeit +2 at a Coruscant site. May retrieve 1 Force each time your deploy a musician to same site. Once during each of your turns, may use 1 Force to 'charm' one male of ability < 3 present- male is forfeit = 0 for remainder of turn.",
+        "gametext": "Power and forfeit +2 at a Coruscant site. May retrieve 1 Force each time you deploy a musician to same site. Once during each of your turns, may use 1 Force to 'charm' one male of ability < 3 present; male is forfeit = 0 for remainder of turn.",
         "icons": [
           "Special Edition"
         ],
@@ -47201,7 +47201,7 @@
           "No Hyperdrive"
         ],
         "forfeit": "3",
-        "gametext": "Deploy -2 to Death Star II or Endor. Permanent pilot provides ability of 2 add adds 1 to power and maneuver.",
+        "gametext": "Deploy -2 to Death Star II or Endor. Permanent pilot provides ability of 2 and adds 1 to power and maneuver.",
         "icons": [
           "Pilot",
           "Death Star II"
@@ -48072,7 +48072,7 @@
           "Special Edition"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/SpecialEdition-Dark/large/sergeantmajorbursk.gif",
-        "lore": "Leader of most brutal snowtrooper plotoon in the battle of Hoth. Cunning planner. Coordinates attacks and manages troop movements.",
+        "lore": "Leader of most brutal snowtrooper platoon in the battle of Hoth. Cunning planner. Coordinates attacks and manages troop movements.",
         "power": "3",
         "subType": "Imperial",
         "title": "•Sergeant Major Bursk",
@@ -48482,7 +48482,7 @@
           "Death Star II"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/DeathStarII-Dark/large/sfsls72tiecannon.gif",
-        "lore": "TIE cannon mass produced at Wakeelmui system. Campatable with multiple TIE models for ease of deployment.",
+        "lore": "TIE cannon mass produced at Wakeelmui system. Compatible with multiple TIE models for ease of deployment.",
         "subType": "Starship",
         "title": "SFS L-s7.2 TIE Cannon",
         "type": "Weapon"
@@ -51288,7 +51288,7 @@
         "destiny": "3",
         "errataSymbol": "E1",
         "forfeit": "1",
-        "gametext": "Deploys free to same site as an Imperial leader. Once per turn, may target a non-unique Imperial warrior present; target is power +1 for remainder of turn. When forfeited at same site as an Imperial leader or (non-cadet trooper), also satisfies all remaining attrition against you.",
+        "gametext": "Deploys free to same site as an Imperial leader. Once per turn, may target a non-unique Imperial warrior present; target is power +1 for remainder of turn. When forfeited at same site as an Imperial leader (or non-cadet trooper), also satisfies all remaining attrition against you.",
         "icons": [
           "Premium"
         ],
@@ -52818,7 +52818,7 @@
           "Special Edition"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/SpecialEdition-Dark/large/tatooineoccupation.gif",
-        "lore": "Sandtroopers commanded by Governor Aryon do not enjoy their assignment. They find a means of venting their frustrations by harassing the local inhibitors.",
+        "lore": "Sandtroopers commanded by Governor Aryon do not enjoy their assignment. They find a means of venting their frustrations by harassing the local inhabitants.",
         "title": "•Tatooine Occupation",
         "type": "Effect",
         "uniqueness": "*"
@@ -56073,7 +56073,7 @@
           "No Hyperdrive"
         ],
         "forfeit": "2",
-        "gametext": "Power +2 during a Bombing Run battle. Permanent pilot aboard provides ability of 1. At any time during your turn, may use 1 Force to 'diffuse' (lose or return to hand) any one Orbital Mine present.",
+        "gametext": "Power +2 during a Bombing Run battle. Permanent pilot aboard provides ability of 1. At any time during your turn, may use 1 Force to 'defuse' (lose or return to hand) any one Orbital Mine present.",
         "icons": [
           "Pilot",
           "Dagobah"
@@ -58616,7 +58616,7 @@
         "deploy": "2",
         "destiny": "3",
         "forfeit": "4",
-        "gametext": "May add 1 pilot and 4 passengers. Permanent pilot aboard provides ability of 2. Moves for free. While Vader aboard, opponent must have ability > 5 to draw battle destiny at same system. May not Talon Roll.",
+        "gametext": "May add 1 pilot and 4 passengers. Permanent pilot aboard provides ability of 2. Moves for free. While Vader aboard, opponent must have ability > 5 to draw battle destiny at same system. May not Tallon Roll.",
         "hyperspeed": "3",
         "icons": [
           "Pilot",
@@ -60223,7 +60223,7 @@
       "counterpart": "Away Put Your Weapon",
       "front": {
         "destiny": "5",
-        "gametext": "USED: If a lightsaber was just used to enhance a Force drain, place it in owner's Used Pile. LOST: Place any or all of you devices and character weapons on table in your Used Pile.",
+        "gametext": "USED: If a lightsaber was just used to enhance a Force drain, place it in owner's Used Pile. LOST: Place any or all of your devices and character weapons on table in your Used Pile.",
         "icons": [
           "Cloud City"
         ],
@@ -61421,7 +61421,7 @@
         "deploy": "2",
         "destiny": "3",
         "forfeit": "4",
-        "gametext": "Adds 2 to power of anything he pilots. Once per turn, may take a just drawn race destiny into hand. Once during a battle Yade is in at a system may use 2 Force to draw destiny. If destiny is odd, add one battle destiny; if even, destiny into hand.",
+        "gametext": "Adds 2 to power of anything he pilots. Once per turn, may take a just drawn race destiny into hand. Once during a battle Yade is in at a system may use 2 Force to draw destiny. If destiny is odd, add one battle destiny; if even, take destiny into hand.",
         "icons": [
           "Pilot",
           "Warrior",
@@ -72649,7 +72649,7 @@
           "Set 23"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/Virtual23-Dark/large/elivantoindreadnaught.gif",
-        "lore": "Introduced during the Clone Wars. 600 meters long. Some have cargo space converted to TIE hanger bays. Still used to maintain an Imperial presence in the Outer Rim.",
+        "lore": "Introduced during the Clone Wars. 600 meters long. Some have cargo space converted to TIE hangar bays. Still used to maintain an Imperial presence in the Outer Rim.",
         "power": "5",
         "subType": "Capital: Dreadnaught-Class Heavy Cruiser",
         "title": "•Eli Vanto In Dreadnaught",

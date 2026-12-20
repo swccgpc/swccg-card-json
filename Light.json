@@ -2374,7 +2374,7 @@
           "Set 0"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/Virtual0-Light/large/altercoruscant.gif",
-        "lore": "A user of the Force can alter the environment to affect the minds of others. 'The Force can have a strong influence on the weak-minded.'",
+        "lore": "The Force can be used to affect the things around a Jedi. 'Always remember, your focus determines your reality.'",
         "subType": "Used Or Lost",
         "title": "Alter (Coruscant) (V)",
         "type": "Interrupt",
@@ -5263,7 +5263,7 @@
         "errataNotes": "Added the word 'total' as a clarification. No gameplay change.",
         "errataSymbol": "E1",
         "forfeit": "5",
-        "gametext": "If about to be lost, may fire Baze's Cannon. Permanent weapon is •Baze's Cannon (may target a character for free; draw destiny;  add 1 if targeting a character of ability < 3; target hit, and it's forfeit = 0, if total destiny +1 > defense value).",
+        "gametext": "If about to be lost, may fire Baze's Cannon. Permanent weapon is •Baze's Cannon (may target a character for free; draw destiny;  add 1 if targeting a character of ability < 3; target hit, and its forfeit = 0, if total destiny +1 > defense value).",
         "icons": [
           "Permanent Weapon",
           "Warrior",
@@ -7748,7 +7748,7 @@
     {
       "front": {
         "destiny": "3",
-        "gametext": "Deploy on table. Once per game, may deploy Jar Jar from Reserve Deck; reshuffle. If you just lost Jar Jar from a site, may place him here. At any time, may use 3 Force to take Jar Jar from here into hand. Episode I",
+        "gametext": "Deploy on table. Once per game, may deploy Jar Jar from Reserve Deck; reshuffle. If you just lost Jar Jar from a site, may place him here. At any time, may use 3 Force to take Jar Jar from here into hand.",
         "icons": [
           "Episode I",
           "Tatooine"
@@ -8626,7 +8626,7 @@
           "Theed Palace"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/TheedPalace-Light/large/captaintarpals.gif",
-        "lore": "Gungan leader of the forces that patrol and protect the city of Otoh Gunga. Consistantly placed in the top ten of the Big Nasty Free-For-All.",
+        "lore": "Gungan leader of the forces that patrol and protect the city of Otoh Gunga. Consistently placed in the top ten of the Big Nasty Free-For-All.",
         "power": "3",
         "subType": "Alien",
         "title": "•Captain Tarpals",
@@ -9831,7 +9831,7 @@
         "deploy": "4",
         "destiny": "2",
         "forfeit": "5",
-        "gametext": "If a battle was just initiated here, may peek at the top card of any Reserve Desk; return it or place it on top of owner's Force Pile. If just lost, may take into hand from reserve deck; reshuffle or retrieve Baze. Once per game, you may re-circulate.",
+        "gametext": "If a battle was just initiated here, may peek at the top card of any Reserve Deck; return it or place it on top of owner's Force Pile. If just lost, may take into hand from reserve deck; reshuffle or retrieve Baze. Once per game, you may re-circulate.",
         "icons": [
           "Warrior",
           "Set 7"
@@ -9871,7 +9871,7 @@
         "deploy": "4",
         "destiny": "2",
         "forfeit": "5",
-        "gametext": "If a battle was just initiated here, may peek at the top card of any Reserve Desk; return it or place it on top of owner's Force Pile. If just lost, may take into hand from reserve deck; reshuffle or retrieve Baze. Once per game, you may re-circulate.",
+        "gametext": "If a battle was just initiated here, may peek at the top card of any Reserve Deck; return it or place it on top of owner's Force Pile. If just lost, may take into hand from reserve deck; reshuffle or retrieve Baze. Once per game, you may re-circulate.",
         "icons": [
           "Warrior",
           "Set 7"
@@ -12571,7 +12571,7 @@
     {
       "front": {
         "destiny": "4",
-        "gametext": "If opponent just initiated a Tallon Roll, add your maneuver + ability of one pilot on you targeted starfighter to your total. OR Decrease the maneuver of an opponent's starfighter by 1 for remainder of this turn.",
+        "gametext": "If opponent just initiated a Tallon Roll, add your maneuver + ability of one pilot on your targeted starfighter to your total. OR Decrease the maneuver of an opponent's starfighter by 1 for remainder of this turn.",
         "icons": [
           "A New Hope"
         ],
@@ -12863,7 +12863,7 @@
         "deploy": "2",
         "destiny": "2",
         "forfeit": "4",
-        "gametext": "When present at an exterior site battleground site with your other scout, adds 2 (or 1 if Goo Nee Tay on table) to deploy cost of opponent's characters, vehicles and starships to same site.",
+        "gametext": "When present at an exterior battleground site with your other scout, adds 2 (or 1 if Goo Nee Tay on table) to deploy cost of opponent's characters, vehicles and starships to same site.",
         "icons": [
           "Warrior",
           "Endor"
@@ -13820,7 +13820,7 @@
         "deploy": "3",
         "destiny": "2",
         "forfeit": "4",
-        "gametext": "During any move phase, may fire a weapon at an Undercover spy. Permanent weapon is Clone Snipe Rifle (may target a character or vehicle for free; draw destiny; target hit if destiny +2 > defense value).",
+        "gametext": "During any move phase, may fire a weapon at an Undercover spy. Permanent weapon is Clone Sniper Rifle (may target a character or vehicle for free; draw destiny; target hit if destiny +2 > defense value).",
         "icons": [
           "Warrior",
           "Permanent Weapon",
@@ -14968,7 +14968,7 @@
       "front": {
         "darkSideIcons": 2,
         "destiny": "0",
-        "gametext": "Light: Deploy if Death Star Plans completed and and Death Star system not on table. If 'blown away,' Dark Side loses 8 Force. Dark: X = parsec of current position (starts at 0). Immune to Revolution. You may move Death Star (hyperspeed = 1).",
+        "gametext": "Light: Deploy if Death Star Plans completed and Death Star system not on table. If 'blown away,' Dark Side loses 8 Force. Dark: X = parsec of current position (starts at 0). Immune to Revolution. You may move Death Star (hyperspeed = 1).",
         "icons": [
           "Mobile",
           "Special Edition"
@@ -15896,7 +15896,7 @@
       "back": {
         "destiny": "7",
         "errataSymbol": "E1",
-        "gametext": "Diplomatic Mission To Alderaan: Deploy Tatooine system (with Tantive IV, non-[Reflections II] R2-D2, and Stolen Data Tapes there) and Dune Sea. For remainder of game, you may not deploy Sandwhirl, Strike Planning, Admiral's Orders, or [Episode I] Jedi. While this side up, your Force drains at Tatooine system are -2. Once per turn, may deploy Alderaan or a Tatooine battleground site from Reserve Deck; reshuffle. Until the start of your first turn, Tantive IV may be forfeited to cancel all remaining battle damage. Flip this card if Stolen Data Tapes 'delivered' and Rebels control two battlegrounds (a site and a system). A Weakness Can Be Found: While this this side up, your total battle destiny is +X, where X = number of battlegrounds occupied by Rebels of ability < 4. Once per turn, may deploy Alderaan or a Tatooine battleground site from Reserve Deck; reshuffle. Once per turn, if you just won a battle, may retrieve 1 Force. Flip this card if you do not occupy a battleground site and a battleground system (or you do not control any locations).",
+        "gametext": "Diplomatic Mission To Alderaan: Deploy Tatooine system (with Tantive IV, non-[Reflections II] R2-D2, and Stolen Data Tapes there) and Dune Sea. For remainder of game, you may not deploy Sandwhirl, Strike Planning, Admiral's Orders, or [Episode I] Jedi. While this side up, your Force drains at Tatooine system are -2. Once per turn, may deploy Alderaan or a Tatooine battleground site from Reserve Deck; reshuffle. Until the start of your first turn, Tantive IV may be forfeited to cancel all remaining battle damage. Flip this card if Stolen Data Tapes 'delivered' and Rebels control two battlegrounds (a site and a system). A Weakness Can Be Found: While this side up, your total battle destiny is +X, where X = number of battlegrounds occupied by Rebels of ability < 4. Once per turn, may deploy Alderaan or a Tatooine battleground site from Reserve Deck; reshuffle. Once per turn, if you just won a battle, may retrieve 1 Force. Flip this card if you do not occupy a battleground site and a battleground system (or you do not control any locations).",
         "icons": [
           "A New Hope",
           "Set 3"
@@ -15912,7 +15912,7 @@
         "errataDate": "2024-12-30",
         "errataNotes": "Compared to E1 version, the E2 version bans Strike Planning and Admiral's Orders and increases the Tatooine Force drain penalty from -1 to -2.",
         "errataSymbol": "E2",
-        "gametext": "Diplomatic Mission To Alderaan: Deploy Tatooine system (with Tantive IV, non-[Reflections II] R2-D2, and Stolen Data Tapes there) and Dune Sea. For remainder of game, you may not deploy Sandwhirl, Strike Planning, Admiral's Orders, or [Episode I] Jedi. While this side up, your Force drains at Tatooine system are -2. Once per turn, may deploy Alderaan or a Tatooine battleground site from Reserve Deck; reshuffle. Until the start of your first turn, Tantive IV may be forfeited to cancel all remaining battle damage. Flip this card if Stolen Data Tapes 'delivered' and Rebels control two battlegrounds (a site and a system). A Weakness Can Be Found: While this this side up, your total battle destiny is +X, where X = number of battlegrounds occupied by Rebels of ability < 4. Once per turn, may deploy Alderaan or a Tatooine battleground site from Reserve Deck; reshuffle. Once per turn, if you just won a battle, may retrieve 1 Force. Flip this card if you do not occupy a battleground site and a battleground system (or you do not control any locations).",
+        "gametext": "Diplomatic Mission To Alderaan: Deploy Tatooine system (with Tantive IV, non-[Reflections II] R2-D2, and Stolen Data Tapes there) and Dune Sea. For remainder of game, you may not deploy Sandwhirl, Strike Planning, Admiral's Orders, or [Episode I] Jedi. While this side up, your Force drains at Tatooine system are -2. Once per turn, may deploy Alderaan or a Tatooine battleground site from Reserve Deck; reshuffle. Until the start of your first turn, Tantive IV may be forfeited to cancel all remaining battle damage. Flip this card if Stolen Data Tapes 'delivered' and Rebels control two battlegrounds (a site and a system). A Weakness Can Be Found: While this side up, your total battle destiny is +X, where X = number of battlegrounds occupied by Rebels of ability < 4. Once per turn, may deploy Alderaan or a Tatooine battleground site from Reserve Deck; reshuffle. Once per turn, if you just won a battle, may retrieve 1 Force. Flip this card if you do not occupy a battleground site and a battleground system (or you do not control any locations).",
         "icons": [
           "A New Hope",
           "Set 3"
@@ -23171,7 +23171,7 @@
         "deploy": "1",
         "destiny": "3",
         "forfeit": "2",
-        "gametext": "May add 2 pilots or passengers. Immune to attrition < 3 when Lieutenat Telsij or Karie Neth piloting (when both immune to attrition < 5 and adds one destiny to power only).",
+        "gametext": "May add 2 pilots or passengers. Immune to attrition < 3 when Lieutenant Telsij or Karie Neth piloting (when both immune to attrition < 5 and adds one destiny to power only).",
         "hyperspeed": "4",
         "icons": [
           "Nav Computer",
@@ -23249,7 +23249,7 @@
       "front": {
         "destiny": "5",
         "errataSymbol": "E1",
-        "gametext": "Deploy on table. If Death Star 'blown away': Whenever you deploy a unique (*) starship to a system location, retrieve 3 Force; Once per during each of your turns you may deploy (for free) a starship from hand or Reserve Deck and reshuffle. (Immune to Alter.)",
+        "gametext": "Deploy on table. If Death Star 'blown away': Whenever you deploy a unique (*) starship to a system location, retrieve 3 Force; once during each of your turns you may deploy (for free) a starship from hand or Reserve Deck and reshuffle. (Immune to Alter.)",
         "icons": [
           "Tatooine"
         ],
@@ -23530,7 +23530,7 @@
         "deploy": "2",
         "destiny": "3",
         "forfeit": "3",
-        "gametext": "May add 1 pilot. Power -1 when opponent has a starfighter present with higher maneuver. Maneuver +2 at a Death Star II sectors. Immune to attrition < 4 when Tycho Celchu piloting.",
+        "gametext": "May add 1 pilot. Power -1 when opponent has a starfighter present with higher maneuver. Maneuver +2 at a Death Star II sector. Immune to attrition < 4 when Tycho Celchu piloting.",
         "hyperspeed": "4",
         "icons": [
           "Nav Computer",
@@ -24933,7 +24933,7 @@
       "counterpart": "Cold Feet (V)",
       "front": {
         "destiny": "5",
-        "gametext": "USED: Play a Defensive Shield from under your Starting Effect. [Immune to Sense.] OR Cancel Counter Attack, [Set 0] Defensive Fire, or Hidden Weapons. OR Make a just drawn Overload destiny = ½. LOST: Cancel Cease Fire! or I Have You Now.",
+        "gametext": "USED: Play a Defensive Shield from under your Starting Effect. [Immune to Sense.] OR Cancel Counter Assault, [Set 0] Defensive Fire, or Hidden Weapons. OR Make a just drawn Overload destiny = ½. LOST: Cancel Cease Fire! or I Have You Now.",
         "icons": [
           "Set 1"
         ],
@@ -28123,7 +28123,7 @@
         "destiny": "4",
         "gametext": "If you must lose Force for any reason, reduce the loss by X amount by using X Force.",
         "imageUrl": "https://res.starwarsccg.org/cards/Premiere-Light/large/itcouldbeworse.gif",
-        "lore": "After escaping Detention Block AA-23. Rebels found themselves in the trash compactor. Leia point out, 'It could be worse.' It soon was.",
+        "lore": "After escaping Detention Block AA-23. Rebels found themselves in the trash compactor. Leia pointed out, 'It could be worse.' It soon was.",
         "subType": "Used",
         "title": "It Could Be Worse",
         "type": "Interrupt"
@@ -29958,7 +29958,7 @@
           "Hoth"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/Hoth-Light/large/k3pokaythreepio.gif",
-        "lore": "Old-model protocol droid. Learned military tactics while under the ownership of Commander Narra. In charge of the droid pool at Echo Base. May initiate battle and be battled.",
+        "lore": "Old-model protocol droid. Learned military tactics while under the ownership of Commander Narra. In charge of the droid pool at Echo Base.",
         "power": "1",
         "subType": "Droid",
         "title": "•K-3PO (Kay-Threepio)",
@@ -32159,7 +32159,7 @@
       ],
       "front": {
         "destiny": "4",
-        "gametext": "Deploy on any system. Once per game, may take Home One into from Reserve Deck; reshuffle. Your Force drains are +1 at battleground systems where you have a Star Cruiser piloted by a character. Effecte canceled when Rendezvous Point on table. (Immune to Alter.)",
+        "gametext": "Deploy on any system. Once per game, may take Home One into hand from Reserve Deck; reshuffle. Your Force drains are +1 at battleground systems where you have a Star Cruiser piloted by a character. Effect canceled when Rendezvous Point on table. (Immune to Alter.)",
         "icons": [
           "Death Star II"
         ],
@@ -33311,7 +33311,7 @@
           "Death Star II"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/DeathStarII-Light/large/liberty.gif",
-        "lore": "Winged star cruiser. Military transport for technical units. Afforced special care by the Alliance's top engineers.",
+        "lore": "Winged star cruiser. Military transport for technical units. Afforded special care by the Alliance's top engineers.",
         "power": "7",
         "subType": "Capital: Mon Calamari Star Cruiser",
         "title": "•Liberty",
@@ -39637,7 +39637,7 @@
           "A New Hope"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/ANewHope-Light/large/nalancheel.gif",
-        "lore": "Male Bith musician. Though he enjoys playing his Bandfill in Figrin D'an's band, he misses the bubblink pink swamps of his homeworld, Clak'dor VII.",
+        "lore": "Male Bith musician. Though he enjoys playing his Bandfill in Figrin D'an's band, he misses the bubbling pink swamps of his homeworld, Clak'dor VII.",
         "power": "2",
         "subType": "Alien",
         "title": "•Nalan Cheel",
@@ -39664,7 +39664,7 @@
       "front": {
         "darkSideIcons": 1,
         "destiny": "0",
-        "gametext": "Light: Force drain +1 here. Once per game, if your control, may take Han's Toolkit into hand from Reserve Deck; reshuffle. Dark: Starships piloted by bounty hunters are power +1 here. All starships may move between here and Nal Hutta as a react.",
+        "gametext": "Light: Force drain +1 here. Once per game, if you control, may take Han's Toolkit into hand from Reserve Deck; reshuffle. Dark: Starships piloted by bounty hunters are power +1 here. All starships may move between here and Nal Hutta as a react.",
         "icons": [
           "Planet",
           "Coruscant",
@@ -39711,7 +39711,7 @@
       "front": {
         "darkSideIcons": 1,
         "destiny": "0",
-        "gametext": "Light: Force drain +1 here. Once per game, if your control, may take Han's Toolkit into hand from Reserve Deck; reshuffle. Dark: Starships piloted by bounty hunters are power +1 here. All starships may move between here and Nal Hutta as a react.",
+        "gametext": "Light: Force drain +1 here. Once per game, if you control, may take Han's Toolkit into hand from Reserve Deck; reshuffle. Dark: Starships piloted by bounty hunters are power +1 here. All starships may move between here and Nal Hutta as a react.",
         "icons": [
           "Planet",
           "Coruscant",
@@ -40970,7 +40970,7 @@
       "counterpart": "Image Of The Dark Lord",
       "front": {
         "destiny": "6",
-        "gametext": "Use 4 Force to deploy on any site if opponent is generating at least 3 Force more than you. At that site, adjacent sites and same sites as Obi-Wan, players activate Force only if they have presence.",
+        "gametext": "Use 4 Force to deploy on any site if opponent is generating at least 3 Force more than you. At that site, adjacent sites and same site as Obi-Wan, players activate Force only if they have presence.",
         "icons": [
           "Dagobah"
         ],
@@ -41241,7 +41241,7 @@
       ],
       "front": {
         "destiny": "2",
-        "gametext": "Target one of your characters at a Cloud City site. Draw destiny. If destiny > character's destiny number, retrieve Force equal to the distance. If destiny < character's destiny number, lose difference. If destiny = character's destiny number, character is lost.",
+        "gametext": "Target one of your characters at a Cloud City site. Draw destiny. If destiny > character's destiny number, retrieve Force equal to the difference. If destiny < character's destiny number, lose difference. If destiny = character's destiny number, character is lost.",
         "icons": [
           "Cloud City"
         ],
@@ -42352,7 +42352,7 @@
           "Set 0"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/Virtual0-Light/large/overseer.gif",
-        "lore": "Used to combat pirate activity in and around Cloud City. Top speed in atmosphere 1,150 kph. Hyperdrive installed by Bespin Motors.",
+        "lore": "Blank.",
         "maneuver": "4",
         "power": "3",
         "subType": "Starfighter: Modified Z-95 Headhunter",
@@ -46065,7 +46065,7 @@
           "Astromech Droid"
         ],
         "forfeit": "3",
-        "gametext": "While aboard your capital starship, adds 1 to power and 2 to hyperspeed, and that starship is immune to attrition < 4. While at Central Core, Death Star requires +2 to move.",
+        "gametext": "While aboard your capital starship, adds 1 to power and 2 to hyperspeed, and that starship is immune to attrition < 4. While at Central Core, Death Star requires +2 Force to move.",
         "icons": [
           "Nav Computer",
           "Special Edition"
@@ -46972,7 +46972,7 @@
       "counterpart": "Imperial Command",
       "front": {
         "destiny": "4",
-        "gametext": "Each of your admirals and generals is forfeit +1 for remainder of turn. OR If your admiral is in battle at a system (or your general, except Obi-Wan, is in battle at a site), you may either add one battle destiny or prevent opponent from drawing more that one battle destiny.",
+        "gametext": "Each of your admirals and generals is forfeit +1 for remainder of turn. OR If your admiral is in battle at a system (or your general, except Obi-Wan, is in battle at a site), you may either add one battle destiny or prevent opponent from drawing more than one battle destiny.",
         "icons": [
           "Death Star II"
         ],
@@ -52913,7 +52913,7 @@
         "deploy": "2",
         "destiny": "3",
         "forfeit": "3",
-        "gametext": "Subtracts 2 from forfeit of each opponent's pilots at same site. Prevents characters from moving to or from same or adjacent sites using Elis Helrot or Nabrun Leids.",
+        "gametext": "Subtracts 2 from forfeit of each opponent's pilot at same site. Prevents characters from moving to or from same or adjacent sites using Elis Helrot or Nabrun Leids.",
         "icons": [
           "Jabba's Palace"
         ],
@@ -53890,7 +53890,7 @@
           "Dagobah"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/Dagobah-Light/large/spaceslug.gif",
-        "lore": "Immense spaceborn predator. Consumes minerals, mynocks and the occasional passing starfighter. Lives in asteroid caves. Only one meter long at birth.",
+        "lore": "Immense spaceborne predator. Consumes minerals, mynocks and the occasional passing starfighter. Lives in asteroid caves. Only one meter long at birth.",
         "power": "*",
         "subType": "Space",
         "title": "<>Space Slug",
@@ -53988,7 +53988,7 @@
         "errataSymbol": "E1",
         "gametext": "Sell one of your vehicles or droids at Mos Eisley or same site as Wioslea. Draw two destiny (three destiny if vehicle is Luke's X-34 Landspeeder). The total is the 'offer,' which you must accept. Activate that much Force; then vehicle or droid is lost.",
         "imageUrl": "https://res.starwarsccg.org/cards/Premiere-Light/large/spaceportspeeders.gif",
-        "lore": "Spacesport Speeders buys, trades and sells floater. Wioslea is known as a shrewd bargainer. Luke got 2,000 credits for his X-24 speeder.",
+        "lore": "Spaceport Speeders buys, trades and sells floaters. Wioslea is known as a shrewd bargainer. Luke got 2,000 credits for his X-24 speeder.",
         "subType": "Used",
         "title": "•••Spaceport Speeders",
         "type": "Interrupt",
@@ -54933,7 +54933,7 @@
       "front": {
         "darkSideIcons": 1,
         "destiny": "0",
-        "gametext": "Light: To move your starship between here and Death Star II, system it orbits, or Mon Calmari requires -1 Force. Dark: Your starships deploy +1 here.",
+        "gametext": "Light: To move your starship between here and Death Star II, system it orbits, or Mon Calamari requires -1 Force. Dark: Your starships deploy +1 here.",
         "icons": [
           "Planet",
           "Death Star II"
@@ -57720,7 +57720,7 @@
           "Jabba's Palace"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/JabbasPalace-Light/large/tessek.gif",
-        "lore": "Quarien accountant. Embezzling from Jabba. Leader. Escaped Mon Calamari after its subjugation by the Empire. Plotting to kill Jabba and free the Hutt's captives.",
+        "lore": "Quarren accountant. Embezzling from Jabba. Leader. Escaped Mon Calamari after its subjugation by the Empire. Plotting to kill Jabba and free the Hutt's captives.",
         "power": "1",
         "subType": "Alien",
         "title": "•Tessek",
@@ -57975,7 +57975,7 @@
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/Virtual4-Light/large/thefalconjunkyardgarbageback.gif",
         "landspeed": "2",
-        "lore": "Han's 'special modifications' for Millennium Falcon included security mechanisms, deflector shields, hull plating, faster hyperdrive and enhanced weapons. Enclosed.",
+        "lore": "The Millennium Falcon's well-known reputation is favorable not only for its captain and first mate, but for the Alliance as well. Enclosed.",
         "maneuver": "5",
         "power": "3",
         "subType": "Combat Vehicle: Heavily-Modified Light Freighter",
@@ -58345,7 +58345,7 @@
     {
       "front": {
         "destiny": "4",
-        "gametext": "Deploy on Tatooine system or Dagobah system. Target another system. At locations related to target system, opponent's Force drain modifiers are canceled. Effect canceled of opponent controls this system. (Immune to Alter.)",
+        "gametext": "Deploy on Tatooine system or Dagobah system. Target another system. At locations related to target system, opponent's Force drain modifiers are canceled. Effect canceled if opponent controls this system. (Immune to Alter.)",
         "icons": [
           "Special Edition"
         ],
@@ -60599,7 +60599,7 @@
       "counterpart": "Resistance",
       "front": {
         "destiny": "4",
-        "gametext": "Deploy on your side of table. While you occupy at least three battlegrounds or opponent occupies no battle grounds, you lose no more than 2 Force from each Force drain or 'insert' card. (Immune to Alter.)",
+        "gametext": "Deploy on your side of table. While you occupy at least three battlegrounds or opponent occupies no battlegrounds, you lose no more than 2 Force from each Force drain or 'insert' card. (Immune to Alter.)",
         "icons": [
           "Jabba's Palace"
         ],
@@ -62178,7 +62178,7 @@
         "errataDate": "2024-12-30",
         "errataNotes": "Previous text: If We Have A Plan on table, deploy on table. Imperials deploy +1 to Theed Palace Throne Room and, while you occupy that site, you may ignore your Objective's location deployment restrictions. Once per game, may take an [Episode I] system and/or a [Theed Palace] leader into hand from Reserve Deck; reshuffle. [Immune to Alter.]",
         "errataSymbol": "E1",
-        "gametext": "If We Have A Plan on table, deploy on table. Wokling is canceled. While you occupy Theed Palace Throne Room, you may ignore your Objective's location deployment restrictions. Once per game, may take an [Episode I] system and/or [Theed Palace] leader into hand from Reserve Deck; reshuffle. [Immune to Alter.]",
+        "gametext": "If We Have A Plan on table, deploy on table. Wokling is canceled. While you occupy Theed Palace Throne Room, you may ignore your Objective's location deployment restrictions. Once per game, may take an [Episode I] system and/or a [Theed Palace] leader into hand from Reserve Deck; reshuffle. [Immune to Alter.]",
         "icons": [
           "Episode I",
           "Set 1"
@@ -67368,6 +67368,7 @@
           "Set 14"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/Virtual14-Light/large/ouronlyhope.gif",
+        "lore": "'The Emperor knew, as I did, if Anakin were to have any offspring, they would be a threat to him.'",
         "subType": "Used",
         "title": "•Our Only Hope (V)",
         "type": "Interrupt",
@@ -67687,7 +67688,7 @@
           "Set 15"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/Virtual15-Light/large/c3po.gif",
-        "lore": "Cybot Galactica 3PO human-cyborg relations droid. Fluent in over six million forms of communication. 112 years old. Has never been memorywiped... as far as he knows.",
+        "lore": "Cybot Galactica 3PO human-cyborg relations droid. Fluent in over six million forms of communication. 112 years old. Has never been memory-wiped... as far as he knows.",
         "power": "1",
         "subType": "Droid",
         "title": "•C-3PO (See-Threepio) (V)",
@@ -73498,7 +73499,7 @@
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/VirtualAlternateImage-Light/large/thefalconjunkyardgarbageback_ai.gif",
         "landspeed": "2",
-        "lore": "Han's 'special modifications' for Millennium Falcon included security mechanisms, deflector shields, hull plating, faster hyperdrive and enhanced weapons. Enclosed.",
+        "lore": "The Millennium Falcon's well-known reputation is favorable not only for its captain and first mate, but for the Alliance as well. Enclosed.",
         "maneuver": "5",
         "power": "3",
         "subType": "Combat Vehicle: Heavily-Modified Light Freighter",
@@ -75330,7 +75331,7 @@
       ],
       "back": {
         "destiny": "7",
-        "gametext": "The Empire Knows We're Here: Deploy Hoth and 1st Marker. For remainder of game, Hoth Energy Shield does not extend beyond 1st Marker. You may not deploy Ice Storm, [Special Edition] Leia, systems, or characters of ability > 4. Echo Base Garrison is immune to Alter. Once per turn, may deploy Echo Command Center or a marker site from Reserve Deck; reshuffle. While this side up, your Force drains are +1 at Hoth system. During your control phase, if you occupy two battleground marker sites, retrieve 1 Force. Flip this card if opponent occupies your Hoth location. Prepare For Ground Assault: While this side up, cancels Hoth Sentry, Sunsdown, and the game text of your Admiral's Orders and unique (•) characters (except gunners, pilots, and troopers on table). Cards 'hit' by your artillery or vehicle weapons may not be used to satisfy attrition. If you just initiated battle, may peek at top X cards of your Used Pile, where X = number of Hoth battlegrounds you occupy; take one into hand and shuffle your Used Pile. Flip this card if opponent does not occupy your Hoth location.",
+        "gametext": "The Empire Knows We're Here: Deploy Hoth and 1st Marker. For remainder of game, Hoth Energy Shield does not extend beyond 1st Marker. You may not deploy Ice Storm, [Special Edition] Leia, systems, or characters of ability > 4. Echo Base Garrison is immune to Alter. Once per turn, may deploy Echo Command Center or a marker site from Reserve Deck; reshuffle. While this side up, your Force drains are +1 at Hoth system. During your control phase, if you occupy two battleground marker sites, retrieve 1 Force. Flip this card if opponent occupies your Hoth location. Prepare For Ground Assault: While this side up, cancels Hoth Sentry, Sunsdown, and the game text of your Admiral's Orders and unique (•) characters (except gunners, pilots, and troopers) on table. Cards 'hit' by your artillery or vehicle weapons may not be used to satisfy attrition. If you just initiated battle, may peek at top X cards of your Used Pile, where X = number of Hoth battlegrounds you occupy; take one into hand and shuffle your Used Pile. Flip this card if opponent does not occupy your Hoth location.",
         "icons": [
           "Hoth",
           "Set 22"
@@ -75343,7 +75344,7 @@
       },
       "front": {
         "destiny": "0",
-        "gametext": "The Empire Knows We're Here: Deploy Hoth and 1st Marker. For remainder of game, Hoth Energy Shield does not extend beyond 1st Marker. You may not deploy Ice Storm, [Special Edition] Leia, systems, or characters of ability > 4. Echo Base Garrison is immune to Alter. Once per turn, may deploy Echo Command Center or a marker site from Reserve Deck; reshuffle. While this side up, your Force drains are +1 at Hoth system. During your control phase, if you occupy two battleground marker sites, retrieve 1 Force. Flip this card if opponent occupies your Hoth location. Prepare For Ground Assault: While this side up, cancels Hoth Sentry, Sunsdown, and the game text of your Admiral's Orders and unique (•) characters (except gunners, pilots, and troopers on table). Cards 'hit' by your artillery or vehicle weapons may not be used to satisfy attrition. If you just initiated battle, may peek at top X cards of your Used Pile, where X = number of Hoth battlegrounds you occupy; take one into hand and shuffle your Used Pile. Flip this card if opponent does not occupy your Hoth location.",
+        "gametext": "The Empire Knows We're Here: Deploy Hoth and 1st Marker. For remainder of game, Hoth Energy Shield does not extend beyond 1st Marker. You may not deploy Ice Storm, [Special Edition] Leia, systems, or characters of ability > 4. Echo Base Garrison is immune to Alter. Once per turn, may deploy Echo Command Center or a marker site from Reserve Deck; reshuffle. While this side up, your Force drains are +1 at Hoth system. During your control phase, if you occupy two battleground marker sites, retrieve 1 Force. Flip this card if opponent occupies your Hoth location. Prepare For Ground Assault: While this side up, cancels Hoth Sentry, Sunsdown, and the game text of your Admiral's Orders and unique (•) characters (except gunners, pilots, and troopers) on table. Cards 'hit' by your artillery or vehicle weapons may not be used to satisfy attrition. If you just initiated battle, may peek at top X cards of your Used Pile, where X = number of Hoth battlegrounds you occupy; take one into hand and shuffle your Used Pile. Flip this card if opponent does not occupy your Hoth location.",
         "icons": [
           "Hoth",
           "Set 22"
@@ -81255,7 +81256,7 @@
           "Set 27"
         ],
         "imageUrl": "https://res.starwarsccg.org/cards/Virtual27-Light/large/sacrificeforsomethingbiggerfront.gif",
-        "lore": "When a Jedi dies, the spirit spreads through the Force and touches t11he living.",
+        "lore": "When a Jedi dies, the spirit spreads through the Force and touches the living.",
         "subType": "Front",
         "title": "•Sacrifice For Something Bigger / •Sacrifice For Something Bigger",
         "type": "Effect",
